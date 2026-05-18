@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado da Triagem</title>
+</head>
+<body>
+    <h1>Resultado da Triagem</h1>
+
+    <p>Pontuação obtida:</p>
+    <h2 th:text="${pontuacao}"></h2>
+
+    <p>Nível identificado:</p>
+    <h2 th:text="${resultado}"></h2>
+
+    <p>
+        Atenção: este sistema não realiza diagnóstico médico.
+        Ele apenas apresenta uma triagem inicial com base nas respostas informadas.
+    </p>
+
+    <a href="/triagem">Refazer triagem</a>
+    <br><br>
+    <a href="/">Voltar para início</a>
+</body>
+</html>
